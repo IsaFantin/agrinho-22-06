@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho: Campo e Cidade</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f9;
+            text-align: center;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .container {
+            margin-top: 30px;
+        }
+        button {
+            padding: 12px 24px;
+            font-size: 16px;
+            margin: 10px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .btn-campo {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .btn-cidade {
+            background-color: #2196F3;
+            color: white;
+        }
+        button:hover {
+            opacity: 0.8;
+        }
+        #conteudo {
+            margin-top: 30px;
+            padding: 20px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            background-color: white;
+            min-height: 150px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Estudo Cultural e Geográfico: Campo vs. Cidade</h1>
+        <p>Clique nos botões abaixo para explorar as características de cada ambiente.</p>
+    </header>
+
+    <div class="container">
+        <button class="btn-campo" onclick="mostrarInfo('campo')">Explorar o Campo</button>
+        <button class="btn-cidade" onclick="mostrarInfo('cidade')">Explorar a Cidade</button>
+    </div>
+
+    <div id="conteudo">
+        <h3>Selecione uma opção acima para começar.</h3>
+        <p>Descubra as principais diferenças, vantagens e o estilo de vida de cada cenário.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
